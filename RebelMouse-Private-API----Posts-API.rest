@@ -107,4 +107,4 @@ the value "unpublish" can be sent to API in order to unpublish a post.
 
    * ``draft_url`` is returned in response payload when unpublishing a post.
 
-.. _listicles: #file-listicles-rst
+.. _listicles: https://github.com/RebelMouseTeam/RebelMouse-Wiki/wiki/RebelMouse-Private-API----Listicles
