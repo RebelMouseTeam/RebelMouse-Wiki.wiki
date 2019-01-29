@@ -186,6 +186,9 @@ Overall Posts Stats
 
    GET https://{roar_domain}/api/1.2/insights/posts/ordered?order={order}&period={period}&limit={limit}&offset={offset}&access_token={access_token}
 
+Parameters
+**********
+
 Argument        Required    Description                               Restrictions                                                                       Example
 order           yes         The field for results to be ordered by    Only "total_views" value is valid for now                                          total_views
 period          yes         Period which ends now                     Only "1h", "6h", "12h", "24h", "7d", "30d", "lifetime" values are valid for now    7d
@@ -225,6 +228,9 @@ Individual Posts Stats
 
    GET https://{roar_domain}/api/1.2/insights/posts/details?period={period}&ids={ids}&access_token={access_token}
 
+Parameters
+**********
+
 Argument        Required    Description                  Restrictions                                                                       Example
 period          yes         Period which ends now        Only "1h", "6h", "12h", "24h", "7d", "30d", "lifetime" values are valid for now    7d
 ids             yes         List of post IDs             Positive long numbers separated by comma, Max number = 30                          12312321,4859674589
@@ -261,6 +267,9 @@ Facebook Wins
 ::
 
    GET https://{roar_domain}/api/1.2/insights/posts/wins/facebook?period={period}&ids={ids}&access_token={access_token}
+
+Parameters
+**********
 
 Argument        Required    Description                  Restrictions                                                               Example
 period          yes         Period which ends now        Only "1h", "6h", "12h", "24h", "7d", "30d", "lifetime" values are valid    7d
@@ -303,6 +312,9 @@ Twitter Wins
 ::
 
    GET https://{roar_domain}/api/1.2/insights/posts/wins/twitter?period={period}&ids={ids}&access_token={access_token}
+
+Parameters
+**********
 
 Argument        Required    Description                  Restrictions                                                               Example
 period          yes         Period which ends now        Only "1h", "6h", "12h", "24h", "7d", "30d", "lifetime" values are valid    7d
