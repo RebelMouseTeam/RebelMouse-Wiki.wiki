@@ -37,7 +37,7 @@ Name                   Type             Description
    * ``image_id`` can be found as ``id`` in Image API **response** when uploading or
      editing images.
    * It's possible to use image shortcodes in ``media`` field, you can find them in "shortcode" field inside the
-     payload **response** when uploading images with `Images API <#file-images-rst>`_.
+     payload **response** when uploading images with `Images API <https://github.com/RebelMouseTeam/RebelMouse-Wiki/wiki/RebelMouse-Private-API----Images-API>`_.
 
 Setting Parameters
 ******************
