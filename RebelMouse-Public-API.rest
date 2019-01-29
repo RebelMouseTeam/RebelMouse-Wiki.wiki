@@ -193,7 +193,7 @@ Parameters
 Name             Type    Description
 ================ ======= ===========================================================================================
 ``order``        String  The field for results to be ordered by - Required. Choices: "total_views"
-``total_views``  String  Period which ends now - Required. Choices: "1h", "6h", "12h", "24h", "7d", "30d", "lifetime"
+``period``       String  Period which ends now - Required. Choices: "1h", "6h", "12h", "24h", "7d", "30d", "lifetime"
 ``limit``        Integer Number of records to return - Required
 ``offset``       Integer Number of records to skip - Required
 ``access_token`` String  Access token - Required
@@ -234,10 +234,13 @@ Individual Posts Stats
 Parameters
 **********
 
-Argument        Required    Description                  Restrictions                                                                       Example
-period          yes         Period which ends now        Only "1h", "6h", "12h", "24h", "7d", "30d", "lifetime" values are valid for now    7d
-ids             yes         List of post IDs             Positive long numbers separated by comma, Max number = 30                          12312321,4859674589
-access_token    yes         Access token for the roar    String                                                                             bdQ0XiTDyR2eOsQHkCooS6CeBwgD4vAd81ux4UmTFx2qXfzeEphrCFGZuK8S5Fk6
+================ ======= ===========================================================================================
+Name             Type    Description
+================ ======= ===========================================================================================
+``period``       String  Period which ends now - Required. Choices: "1h", "6h", "12h", "24h", "7d", "30d", "lifetime"
+``IDs``          String  List of post IDs (comma-separated list) - Required
+``access_token`` String  Access token - Required
+================ ======= ===========================================================================================
 
 Response
 ********
