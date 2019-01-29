@@ -1,5 +1,5 @@
-Author API
-==========
+Authors API
+===========
 
 The author API supports creating users that could be used to create drafts.
 
