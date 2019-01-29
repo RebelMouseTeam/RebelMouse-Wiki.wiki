@@ -1,7 +1,10 @@
 RebelMouse Public API
 =====================
 
-RebelMouse Public API version 1.2 is available as of August 16th, 2016. The older version of the API (Public API version 1.1) will be deprecated on December 1st, 2016. Please make sure to switch over any and all calls to the new API by that time.
+RebelMouse Public API version 1.2 is available as of August 16th, 2016.
+The older version of the API (Public API version 1.1) will be deprecated
+on December 1st, 2016. Please make sure to switch over any and all calls
+to the new API by that time.
 
 FRONTPAGE POSTS
 ---------------
