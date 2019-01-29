@@ -144,7 +144,7 @@ Name             Type    Description
 Authors’ Details By Name
 ------------------------
 
-Return authors' details by name.
+Return the authors' details by name.
 
 ::
 
@@ -230,7 +230,8 @@ period          yes         Period which ends now        Only "1h", "6h", "12h",
 ids             yes         List of post IDs             Positive long numbers separated by comma, Max number = 30                          12312321,4859674589
 access_token    yes         Access token for the roar    String                                                                             bdQ0XiTDyR2eOsQHkCooS6CeBwgD4vAd81ux4UmTFx2qXfzeEphrCFGZuK8S5Fk6
 
-Response:
+Response
+********
 
 .. code:: json
 
@@ -244,11 +245,11 @@ Response:
                "records": [{
                    "post_id": 12312321,
                    "total_views": 1234
-                }, {
+               }, {
                    "post_id": 4859674589,
                    "total_views": 4321
-                },
-                ...
+               },
+               ...
                ]
            }
        }
@@ -265,7 +266,9 @@ Argument        Required    Description                  Restrictions           
 period          yes         Period which ends now        Only "1h", "6h", "12h", "24h", "7d", "30d", "lifetime" values are valid    7d
 ids             yes         List of post IDs             Positive long numbers separated by comma, Max number = 30                  12312321,4859674589
 access_token    yes         Access token for the roar    String                                                                     bdQ0XiTDyR2eOsQHkCooS6CeBwgD4vAd81ux4UmTFx2qXfzeEphrCFGZuK8S5Fk6
-Response:
+
+Response
+********
 
 .. code:: json
 
@@ -305,7 +308,9 @@ Argument        Required    Description                  Restrictions           
 period          yes         Period which ends now        Only "1h", "6h", "12h", "24h", "7d", "30d", "lifetime" values are valid    7d
 ids             yes         List of post IDs             Positive long numbers separated by comma, Max number = 30                  12312321,4859674589
 access_token    yes         Access token for the roar    String                                                                     bdQ0XiTDyR2eOsQHkCooS6CeBwgD4vAd81ux4UmTFx2qXfzeEphrCFGZuK8S5Fk6
-Respons:
+
+Response
+********
 
 .. code:: json
 
