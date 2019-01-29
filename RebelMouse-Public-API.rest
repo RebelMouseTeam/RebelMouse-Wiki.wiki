@@ -150,24 +150,36 @@ Return authors' details by name.
 
    GET https://{roar_domain}/api/1.2/authors/name?author_names={author_names}&access_token={access_token}
 
-Argument        Required    Default    Description       Example
-author_names    yes         -          authors' names    positivemouse
-access_token    yes         -          access token      bdQ0XiTDyR2eOsQHkCooS6CeBwgD4vAd81ux4UmTFx2qXfzeEphrCFGZuK8S5Fk6
+Parameters
+**********
 
-AUTHORS’ DETAILS BY FACEBOOK ID
+================ ======= ====================================================
+Name             Type    Description
+================ ======= ====================================================
+``author_names`` String  Authors' names - Required
+``access_token`` String  Access token - Required
+================ ======= ====================================================
+
+Authors' Details By Facebook ID
 -------------------------------
 
-Return authors' details by facebook ids.
+Return authors' details by Facebook IDs.
 
 ::
 
    GET https://{roar_domain}/api/1.2/authors/facebook?fb_ids={fb_ids}&access_token={access_token}
 
-Argument        Required    Default    Description     Example
-fb_ids          yes         -          facebook ids    19323283
-access_token    yes         -          access token    bdQ0XiTDyR2eOsQHkCooS6CeBwgD4vAd81ux4UmTFx2qXfzeEphrCFGZuK8S5Fk6
+Parameters
+**********
 
-OVERALL POSTS STATS
+================ ======= ====================================================
+Name             Type    Description
+================ ======= ====================================================
+``fb_ids``       String  Facebook IDs - Required
+``access_token`` String  Access token - Required
+================ ======= ====================================================
+
+Overall Posts Stats
 -------------------
 
 ::
@@ -206,7 +218,7 @@ Response
        }
    }
 
-INDIVIDUAL POSTS STATS
+Individual Posts Stats
 ----------------------
 
 ::
@@ -282,7 +294,7 @@ Response:
        }
    }
 
-TWITTER WINS
+Twitter Wins
 ------------
 
 ::
