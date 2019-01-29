@@ -127,4 +127,4 @@ value "publish" can be sent to API in order to publish a draft.
    * Stored data from the draft will be published if not received updated data is coming
      within request payload.
 
-.. _listicles: #file-listicles-rst
+.. _listicles: https://github.com/RebelMouseTeam/RebelMouse-Wiki/wiki/RebelMouse-Private-API----Listicles
