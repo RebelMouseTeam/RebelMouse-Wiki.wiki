@@ -189,12 +189,15 @@ Overall Posts Stats
 Parameters
 **********
 
-Argument        Required    Description                               Restrictions                                                                       Example
-order           yes         The field for results to be ordered by    Only "total_views" value is valid for now                                          total_views
-period          yes         Period which ends now                     Only "1h", "6h", "12h", "24h", "7d", "30d", "lifetime" values are valid for now    7d
-limit           yes         Number of records to return               Positive integer, Max value = 30                                                   10
-offset          yes         Number of records to skip                 Non-negative integer                                                               5
-access_token    yes         Access token for the roar                 String                                                                             bdQ0XiTDyR2eOsQHkCooS6CeBwgD4vAd81ux4UmTFx2qXfzeEphrCFGZuK8S5Fk6
+================ ======= ===========================================================================================
+Name             Type    Description
+================ ======= ===========================================================================================
+``order``        String  The field for results to be ordered by - Required. Choices: "total_views"
+``total_views``  String  Period which ends now - Required. Choices: "1h", "6h", "12h", "24h", "7d", "30d", "lifetime"
+``limit``        Integer Number of records to return - Required
+``offset``       Integer Number of records to skip - Required
+``access_token`` String  Access token - Required
+================ ======= ===========================================================================================
 
 Response
 ********
