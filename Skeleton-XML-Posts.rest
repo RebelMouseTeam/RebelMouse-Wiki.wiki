@@ -22,7 +22,7 @@ Attributes
 
 - ``source`` (default: *frontpage*)
 
-  - *current_page* -- converted into one of the following sources: *tag*, *search* or *frontpage*
+  - *current_page* -- converted into one of the following sources: *frontpage*, *tag*, or *search*
   - *frontpage* (see: `Section Source <#section-source>`_)
   - *tag* (see: `Tag Source <#tag-source>`_)
   - *search* (see: `Search Source <#search-source>`_)
