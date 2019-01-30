@@ -24,6 +24,7 @@ Attributes
 
   - *current_page* -- converted into one of the following sources: *tag*, *search* or *frontpage*
   - *frontpage* (see: `Section Source <#section-source>`_)
+  - *tag* (see: `Section Source <#tag-source>`_)
   - *search* (see: `Search Source <#search-source>`_)
 
 - ``source_site`` (default: *current_site*) -- sets up the context
@@ -51,6 +52,7 @@ Example
         source="frontpage"
         section_url="news"
         from_sections_other_than="politics,sport"
+        order="primacy"
         limit="20"
     />
 
@@ -61,12 +63,48 @@ Attributes
 
   - Can be a specific section name
   - Can be a Skeleton Expression
-  - Loads *Home* section posts if not specified
+  - If not specified
+    - Loads *Home* section posts on the Home Page
+    - Loads current section posts on a Section Page
 
 - ``from_sections_other_than`` (default: ``none``) -- allows to exclude posts from specified sections
 
   - Can be a comma-separated list of section names
   - Can be a Skeleton Expression
+
+- ``order`` (default: *recency*)
+
+  - *recency* -- for the most **recent** results at the top
+  - *primacy* -- for the posts matched by Primary Section at the top
+
+Tag Source
+**********
+
+Example
+#######
+
+.. code:: xml
+
+    <posts 
+        source="tag"
+        tag_name="news"
+        order="primacy"
+        limit="20"
+    />
+
+Attributes
+##########
+
+- ``tag_name`` (default: ``none``) -- allows to specify a tag to pull posts by
+
+  - Can be a specific tag name
+  - Can be a Skeleton Expression
+  - If not specified, loads current tag posts on a Tag Page
+
+- ``order`` (default: *recency*)
+
+  - *recency* -- for the most **recent** results at the top
+  - *primacy* -- for the posts matched by Primary Section at the top
 
 Search Source
 *************
