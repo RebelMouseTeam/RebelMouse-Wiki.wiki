@@ -1,6 +1,8 @@
 Posts
 =====
 
+.. contents::
+
 General Usage
 -------------
 
