@@ -245,15 +245,6 @@ Examples
 
 Attributes
 ##########
-- ``from_sections`` -- allows including posts by specific sections
-
-  - Can be a comma separated list of section names
-  - Can be a Skeleton Expression
-
-- ``from_sections_other_than`` -- allows excluding posts by specific sections
-
-  - Can be a comma separated list of section names
-  - Can be a Skeleton Expression
 
 - ``from_sections_of_current_post`` -- allows including posts by any section of the current post
 
@@ -264,10 +255,12 @@ Attributes
   - Can be a comma separated list of section names
   - Can be a Skeleton Expression
 
-Statuses
-########
-- *admin* -- **TBD**
-- *featured* -- **TBD**
-- *community* -- **TBD**
-- *roar* -- alias for *admin,featured*
-- *published* -- alias for *admin,featured,community*
+- ``from_sections`` -- allows including posts by specific sections
+
+  - Can be a comma separated list of section names
+  - Can be a Skeleton Expression
+
+- ``from_sections_other_than`` -- allows excluding posts by specific sections
+
+  - Can be a comma separated list of section names
+  - Can be a Skeleton Expression
