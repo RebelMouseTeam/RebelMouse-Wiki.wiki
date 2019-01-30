@@ -249,7 +249,7 @@ Attributes
 
   - Can be *true* or *false*
 
-- ``from_sections_of_current_post_other_than`` -- allows including posts by any section of the current post ignoring the specified ones
+- ``from_sections_of_current_post_other_than`` -- allows including posts by any section of the current post other the specified ones
 
   - Can be a comma separated list of section names
   - Can be a Skeleton Expression
