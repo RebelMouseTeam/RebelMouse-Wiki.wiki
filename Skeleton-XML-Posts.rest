@@ -210,7 +210,6 @@ Statuses
 - *roar* -- alias for *admin,featured*
 - *published* -- alias for *admin,featured,community*
 
-
 Sections Filter
 ***************
 
@@ -253,15 +252,111 @@ Attributes
 
 - ``from_sections_of_current_post_other_than`` -- allows including posts by any section of the current post other the specified ones
 
-  - Can be a comma separated list of section names
+  - Can be a comma separated list of section slugs
   - Can be a Skeleton Expression
 
 - ``from_sections`` -- allows including posts by specific sections
 
-  - Can be a comma separated list of section names
+  - Can be a comma separated list of section slugs
   - Can be a Skeleton Expression
 
 - ``from_sections_other_than`` -- allows excluding posts by specific sections
 
-  - Can be a comma separated list of section names
+  - Can be a comma separated list of section slugs
+  - Can be a Skeleton Expression
+
+Authors Filter
+***************
+
+Examples
+########
+
+.. code:: xml
+
+    <posts 
+        ...
+        from_authors_of_current_post="true"
+        from_authors_other_than="john.doe,jane.roe"
+        ...
+    />
+
+.. code:: xml
+
+    <posts 
+        ...
+        from_authors_of_current_post_other_than="john.nokes"
+        from_authors_other_than="john.doe,jane.roe"
+        ...
+    />
+
+.. code:: xml
+
+    <posts 
+        ...
+        from_authors="john.nokes"
+        from_authors_other_than="john.doe,jane.roe"
+        ...
+    />
+
+Attributes
+##########
+
+- ``from_authors_of_current_post`` -- allows including posts by any author of the current post
+
+  - Can be *true* or *false*
+
+- ``from_authors_of_current_post_other_than`` -- allows including posts by any author of the current post other the specified ones
+
+  - Can be a comma separated list of author slugs
+  - Can be a Skeleton Expression
+
+- ``from_authors`` -- allows including posts by specific authors
+
+  - Can be a comma separated list of author slugs
+  - Can be a Skeleton Expression
+
+- ``from_authors_other_than`` -- allows excluding posts by specific authors
+
+  - Can be a comma separated list of author slugs
+  - Can be a Skeleton Expression
+
+Tags Filter
+***************
+
+Examples
+########
+
+.. code:: xml
+
+    <posts 
+        ...
+        from_tags_of_current_post="true"
+        from_tags_other_than="politics,sport"
+        ...
+    />
+
+.. code:: xml
+
+    <posts 
+        ...
+        from_tags="news"
+        from_tags_other_than="politics,sport"
+        ...
+    />
+
+Attributes
+##########
+
+- ``from_tags_of_current_post`` -- allows including posts by any tag of the current post
+
+  - Can be *true* or *false*
+
+- ``from_tags`` -- allows including posts by specific tags
+
+  - Can be a comma separated list of tags
+  - Can be a Skeleton Expression
+
+- ``from_tags_other_than`` -- allows excluding posts by specific tags
+
+  - Can be a comma separated list of tags
   - Can be a Skeleton Expression
