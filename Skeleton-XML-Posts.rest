@@ -39,8 +39,8 @@ Attributes
 Sources
 -------
 
-Search Source
-*************
+Section Source
+**************
 
 Example
 #######
