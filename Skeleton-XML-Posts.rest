@@ -170,6 +170,11 @@ Attributes
 
 - ``[sections filter]`` (see: `Sections Filter <#sections-filter>`_)
 
+Notes
+#####
+
+- Posts from this tag are being loaded after all the other posts loaded
+
 Filtered Source
 ***************
 
