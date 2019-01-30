@@ -26,6 +26,7 @@ Attributes
   - *frontpage* (see: `Section Source <#section-source>`_)
   - *tag* (see: `Tag Source <#tag-source>`_)
   - *search* (see: `Search Source <#search-source>`_)
+  - *filtered* (see: `Filtered Source <#filtered-source>`_)
 
 - ``source_site`` (default: *current_site*) -- sets up the context
 
@@ -139,3 +140,70 @@ Attributes
 
   - 10 -- for the most **relevant** results to be at the top
   - 1 -- for the most **recent** results to be at the top
+
+Filtered Source
+***************
+
+Example
+#######
+
+.. code:: xml
+
+    <posts 
+        source="filtered"
+        [statuses filter]
+        [sections filter]
+        [authors filter]
+        [tags filter]
+        [period filter]
+        limit="20"
+    />
+
+Attributes
+##########
+
+- ``[statuses filter]`` (see: `Statuses Filter <#statuses-filter>`_)
+- ``[sections filter]`` (see: `Sections Filter <#sections-filter>`_)
+- ``[authors filter]`` (see: `Authors Filter <#authors-filter>`_)
+- ``[tags filter]`` (see: `Tags Filter <#tags-filter>`_)
+- ``[period filter]`` (see: `Period Filter <#period-filter>`_)
+
+Filters
+-------
+
+Statuses Filter
+***************
+
+Example
+#######
+
+.. code:: xml
+
+    <posts 
+        ...
+        from_statuses="published"
+        from_statuses_other_than="featured,community"
+        ...
+    />
+
+Attributes
+##########
+- ``from_statuses`` -- allows including posts by specific statuses
+
+  - Can be a comma separated list of statuses
+  - Can be a Skeleton Expression
+
+- ``from_statuses_other_than`` -- allows excluding posts by specific statuses
+
+  - Can be a comma separated list of statuses
+  - Can be a Skeleton Expression
+
+- If neither specified, applies ``from_statuses="roar"`` behavior
+
+Statuses
+########
+- *admin* -- **TBD**
+- *featured* -- **TBD**
+- *community* -- **TBD**
+- *roar* -- alias for *admin,featured*
+- *published* -- alias for *admin,featured,community*
