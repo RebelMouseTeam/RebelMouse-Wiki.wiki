@@ -1,0 +1,11 @@
+Posts
+=====
+
+Usage
+-----
+
+.. code:: xml
+    <posts 
+        source="current_page"
+        limit="20"
+    />
