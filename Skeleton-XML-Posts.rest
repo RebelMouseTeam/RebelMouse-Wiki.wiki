@@ -38,8 +38,6 @@ Attributes
 Sources
 -------
 
-.. _Search Source:
-
 Search Source
 *************
 
