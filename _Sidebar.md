@@ -10,4 +10,4 @@
   - [Webhooks](RebelMouse-Private-API----Webhooks)
 - Skeleton XML
   - [Authors](Skeleton-XML---Authors)
-  - [Posts](Skeleton-XML---Posts)
+  - [Posts](Skeleton-XML-Posts)
