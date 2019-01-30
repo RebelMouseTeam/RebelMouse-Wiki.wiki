@@ -16,6 +16,8 @@ Example
         source_id="some-common-source-id"
         source_site="parent_site"
         source_unique="true"
+        without_current="true"
+        without_posts="123123,3123123,5325235"
         limit="20"
     />
 
@@ -31,6 +33,10 @@ Attributes
   - *filtered* (see: `Filtered Source <#filtered-source>`_)
   - *popular* (see: `Popular Source <#popular-source>`_)
 
+- ``source_id`` (default: ``none``) -- allows combining several <posts /> elements into a single DB call
+
+  - Usually generated automatically based on the other attributes
+
 - ``source_site`` (default: *current_site*) -- sets up the context
 
   - *current_site*
@@ -40,6 +46,13 @@ Attributes
 
   - *parent_site*
     - **runner/roar** -- for all pages
+
+- ``source_unique`` (default: *false*) -- allows managing duplicates 
+- ``without_current`` (default: *false*) -- allows managing current post exclusion
+- ``without_posts`` (default: ``none``) -- allows excluding explicitly specified posts
+
+  - Can be a comma-separated list of post IDs
+  - Can be a Skeleton Experssion
 
 Sources
 -------
