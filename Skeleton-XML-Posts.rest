@@ -30,8 +30,11 @@ Attributes
   - *frontpage* (see: `Section Source <#section-source>`_)
   - *tag* (see: `Tag Source <#tag-source>`_)
   - *search* (see: `Search Source <#search-source>`_)
-  - *filtered* (see: `Filtered Source <#filtered-source>`_)
   - *popular* (see: `Popular Source <#popular-source>`_)
+  - *filtered* (see: `Filtered Source <#filtered-source>`_)
+  - *river* (see: `River Source <#river-source>`_)
+  - *stream* (see: `Stream Source <#stream-source>`_)
+  - *multi* (see: `Multi Source <#multi-source>`_)
 
 - ``source_id`` (default: ``none``) -- allows combining several <posts /> elements into a single DB call
 
@@ -52,7 +55,7 @@ Attributes
 - ``without_posts`` (default: ``none``) -- allows excluding explicitly specified posts
 
   - Can be a comma-separated list of post IDs
-  - Can be a Skeleton Experssion
+  - Can be a Skeleton Expression
 
 Sources
 -------
@@ -232,7 +235,7 @@ Example
 Attributes
 ##########
 
-- ``user_id`` -- requires specifyng a particular user ID for accessing River
+- ``user_id`` -- requires specifying a particular user ID for accessing River
 
   - Can be a user ID
   - Can be a Skeleton Expression
