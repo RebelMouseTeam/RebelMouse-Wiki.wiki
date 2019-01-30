@@ -237,7 +237,8 @@ Examples
 
     <posts 
         ...
-        from_sections_of_current_post_other_than="politics,sport"
+        from_sections_of_current_post_other_than="news"
+        from_sections_other_than="politics,sport"
         ...
     />
 
