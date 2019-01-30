@@ -207,3 +207,66 @@ Statuses
 - *community* -- **TBD**
 - *roar* -- alias for *admin,featured*
 - *published* -- alias for *admin,featured,community*
+
+
+Sections Filter
+***************
+
+Examples
+########
+
+.. code:: xml
+
+    <posts 
+        ...
+        from_sections="news"
+        from_sections_other_than="politics,sport"
+        ...
+    />
+
+.. code:: xml
+
+    <posts 
+        ...
+        from_sections_of_current_post="true"
+        from_sections_other_than="politics,sport"
+        ...
+    />
+
+.. code:: xml
+
+    <posts 
+        ...
+        from_sections_of_current_post_other_than="politics,sport"
+        ...
+    />
+
+
+Attributes
+##########
+- ``from_sections`` -- allows including posts by specific sections
+
+  - Can be a comma separated list of section names
+  - Can be a Skeleton Expression
+
+- ``from_sections_other_than`` -- allows excluding posts by specific sections
+
+  - Can be a comma separated list of section names
+  - Can be a Skeleton Expression
+
+- ``from_sections_of_current_post`` -- allows including posts by any section of the current post
+
+  - Can be *true* or *false*
+
+- ``from_sections_of_current_post_other_than`` -- allows including posts by any section of the current post ignoring the specified ones
+
+  - Can be a comma separated list of section names
+  - Can be a Skeleton Expression
+
+Statuses
+########
+- *admin* -- **TBD**
+- *featured* -- **TBD**
+- *community* -- **TBD**
+- *roar* -- alias for *admin,featured*
+- *published* -- alias for *admin,featured,community*
