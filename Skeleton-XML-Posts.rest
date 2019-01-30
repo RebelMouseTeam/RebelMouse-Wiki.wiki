@@ -23,7 +23,7 @@ Attributes
 - ``source`` (default: *frontpage*)
 
   - *current_page* -- converted into one of the following sources: *tag*, *search* or *frontpage*
-  - *search* (See :ref:`search-source`)
+  - *search* (See :ref:`search-source`, `CNN <http://cnn.com>`_)
 
 - ``source_site`` (default: *current_site*) -- sets up the context
 
