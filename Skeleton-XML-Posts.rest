@@ -36,7 +36,7 @@ Attributes
   - *stream* (see: `Stream Source <#stream-source>`_)
   - *multi* (see: `Multi Source <#multi-source>`_)
 
-- ``source_id`` (default: ``none``) -- allows combining several <posts /> elements into a single DB call
+- ``source_id`` (default: ``none``) -- allows combining several ``<posts />`` elements into a single DB call
 
   - Usually generated automatically based on the other attributes
 
