@@ -8,3 +8,5 @@
   - [Posts API](RebelMouse-Private-API----Posts-API)
   - [Listicles](RebelMouse-Private-API----Listicles)
   - [Webhooks](RebelMouse-Private-API----Webhooks)
+- Skeleton XML
+  - [<authors>](Skeleton-XML---Authors)
