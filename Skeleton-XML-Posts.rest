@@ -202,6 +202,36 @@ Attributes
 - ``[tags filter]`` (see: `Tags Filter <#tags-filter>`_)
 - ``[period filter]`` (see: `Period Filter <#period-filter>`_)
 
+Stream Source
+*************
+
+Example
+#######
+
+.. code:: xml
+
+    <posts
+        source="stream"
+        bucket="~all~"
+        type="popular"
+        period="lifetime"
+    />
+
+Attributes
+##########
+- ``bucket`` -- requires specifying a particular *bucket* of posts
+- ``type``
+
+  - *popular* -- such streams contain posts ordered by PVs
+  - *movable* -- such streams initially contains posts ordered by publishing date but also are supposed to provide an ability to move the posts around manually
+
+- ``period`` -- allows specifying period ending now for Page Views to be taken into the account in the case when ``type="popular"``
+
+Notes
+#####
+- This is still under development
+- It is aimed to replace most of the other sources
+
 Filters
 -------
 
