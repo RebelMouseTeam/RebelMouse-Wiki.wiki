@@ -360,3 +360,52 @@ Attributes
 
   - Can be a comma separated list of tags
   - Can be a Skeleton Expression
+
+Period Filter
+*************
+
+Examples
+########
+
+.. code:: xml
+
+    <posts 
+        ...
+        period="12h"
+        ...
+    />
+
+.. code:: xml
+
+    <posts 
+        ...
+        period="7d"
+        published_before_period="3d"
+        ...
+    />
+
+.. code:: xml
+
+    <posts 
+        ...
+        period="7d"
+        published_before_current_post="true"
+        ...
+    />
+
+Attributes
+##########
+
+- ``period`` -- allows only including posts published within specified period ending now
+
+  - *12h* -- loads posts published during the last 12 hours
+  - *7d* -- loads posts published during the last 7 days
+
+- ``published_before_period`` -- allows excluding posts published within specified period ending now
+
+  - *12h* -- loads posts published not later than 12 hours ago
+  - *7d* -- loads posts published not later than 7 days ago
+
+- ``published_before_current_post`` -- allows excluding posts published after the current one
+
+  - Can be *true* or *false*
