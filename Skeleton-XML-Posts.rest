@@ -219,15 +219,6 @@ Examples
 
     <posts 
         ...
-        from_sections="news"
-        from_sections_other_than="politics,sport"
-        ...
-    />
-
-.. code:: xml
-
-    <posts 
-        ...
         from_sections_of_current_post="true"
         from_sections_other_than="politics,sport"
         ...
@@ -242,6 +233,14 @@ Examples
         ...
     />
 
+.. code:: xml
+
+    <posts 
+        ...
+        from_sections="news"
+        from_sections_other_than="politics,sport"
+        ...
+    />
 
 Attributes
 ##########
