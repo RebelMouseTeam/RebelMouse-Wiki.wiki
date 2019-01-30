@@ -202,6 +202,28 @@ Attributes
 - ``[tags filter]`` (see: `Tags Filter <#tags-filter>`_)
 - ``[period filter]`` (see: `Period Filter <#period-filter>`_)
 
+River Source
+************
+
+Example
+#######
+
+.. code:: xml
+
+    <posts 
+        source="river"
+        user_id="{{request.user.id}}"
+        limit="20"
+    />
+
+Attributes
+##########
+
+- ``user_id`` -- requires specifyng a particular user ID for accessing River
+
+  - Can be a user ID
+  - Can be a Skeleton Expression
+
 Stream Source
 *************
 
