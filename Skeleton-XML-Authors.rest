@@ -1,0 +1,50 @@
+Authors
+=======
+
+Usage
+-----
+
+.. code:: xml
+
+    <authors
+        source_site="current_site"
+        group="editors"
+        order="rating"
+        limit="25"
+        template="jinja/authors.html"
+    />
+
+Attributes
+----------
+
+- ``source_site`` (default: *current_site*) -- sets up the context
+
+  - *current_site*
+
+    - **author/community** -- for profile pages and community posts pages
+    - **runner/roar** -- for other pages
+
+  - *parent_site*
+    - **runner/roar** -- for all pages
+
+- ``group`` (default: ``none``)
+
+  - *readers*
+  - *editors*
+  - *coowners*
+  - *approvals*
+  - *guest_writer*
+  - *guest_editor*
+  - *admins*
+  - *developers*
+
+- ``order`` (default: ``none``)
+
+  - *title*
+  - *rating*
+
+- ``limit`` (default: ``none``)
+- ``template`` (default: *jinja/authors.html*)
+
+  - `jinja/authors.html <https://github.com/RebelMouseTeam/rebelmouse/blob/87a2ad4da65ee853461576d7feb6166fbc93c94b/engine/odysseyonline/templates/jinja/authors.html#L2>`_
+  - `jinja/authors_count.html <https://github.com/RebelMouseTeam/rebelmouse/blob/752811b7ed54172b9259082b73b805016d3f5b2a/engine/odysseyonline/templates/jinja/authors_count.html#L1>`_
