@@ -254,6 +254,24 @@ Notes
 - This is still under development
 - It is aimed to replace most of the other sources
 
+Multi Source
+************
+
+Example
+#######
+
+.. code:: xml
+
+    <posts source="multi" limit="5">
+        <source name="filtered" from_sections="politics" limit="3" />
+        <source name="filtered" from_sections="politics" limit="3" />
+    </posts>
+
+Notes
+#####
+
+- Allows to combine multiple sources
+
 Filters
 -------
 
