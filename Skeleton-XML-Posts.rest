@@ -29,6 +29,7 @@ Attributes
   - *tag* (see: `Tag Source <#tag-source>`_)
   - *search* (see: `Search Source <#search-source>`_)
   - *filtered* (see: `Filtered Source <#filtered-source>`_)
+  - *popular* (see: `Popular Source <#popular-source>`_)
 
 - ``source_site`` (default: *current_site*) -- sets up the context
 
@@ -142,6 +143,32 @@ Attributes
 
   - 10 -- for the most **relevant** results to be at the top
   - 1 -- for the most **recent** results to be at the top
+
+Popular Source
+**************
+
+Example
+#######
+
+.. code:: xml
+
+    <posts 
+        source="popular"
+        period="lifetime"
+        [sections filter]
+        limit="20"
+    />
+
+Attributes
+##########
+
+- ``period`` (default: *1h*) -- allows specifying period ending now for Page Views to be taken into the account
+
+  - *12h* -- loads posts ordered by PVs from the last 12 hours
+  - *7d* -- loads posts ordered by PVs from the last 7 days
+  - *lifetime* -- loads posts ordered by total number of PVs
+
+- ``[sections filter]`` (see: `Sections Filter <#sections-filter>`_)
 
 Filtered Source
 ***************
@@ -396,12 +423,12 @@ Examples
 Attributes
 ##########
 
-- ``period`` -- allows only including posts published within specified period ending now
+- ``period`` (default: *lifetime*) -- allows only including posts published within the specified period ending now
 
   - *12h* -- loads posts published during the last 12 hours
   - *7d* -- loads posts published during the last 7 days
 
-- ``published_before_period`` -- allows excluding posts published within specified period ending now
+- ``published_before_period`` -- allows excluding posts published within the specified period ending now
 
   - *12h* -- loads posts published not later than 12 hours ago
   - *7d* -- loads posts published not later than 7 days ago
