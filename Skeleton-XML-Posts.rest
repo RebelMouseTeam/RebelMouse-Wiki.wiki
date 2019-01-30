@@ -23,6 +23,7 @@ Attributes
 - ``source`` (default: *frontpage*)
 
   - *current_page* -- converted into one of the following sources: *tag*, *search* or *frontpage*
+  - *frontpage* (see: `Section Source <#section-source>`_)
   - *search* (see: `Search Source <#search-source>`_)
 
 - ``source_site`` (default: *current_site*) -- sets up the context
@@ -37,6 +38,35 @@ Attributes
 
 Sources
 -------
+
+Search Source
+*************
+
+Example
+#######
+
+.. code:: xml
+
+    <posts 
+        source="frontpage"
+        section_url="news"
+        from_sections_other_than="politics,sport"
+        limit="20"
+    />
+
+Attributes
+##########
+
+- ``section_url`` (default: ``none``) -- allows to specify a section to pull posts from
+
+  - Can be a specific section name
+  - Can be a Skeleton Expression
+  - Loads *Home* section posts if not specified
+
+- ``from_sections_other_than`` (default: ``none``) -- allows to exclude posts from specified sections
+
+  - Can be a comma-separated list of section names
+  - Can be a Skeleton Expression
 
 Search Source
 *************
@@ -63,11 +93,11 @@ Attributes
   - Can be a specific phrase
   - Can be a Skeleton Expression
 
-- ``bucket`` (default: ``none``) -- allows to search within a specific pre-defined bucket
+- ``bucket`` (default: ``none``) -- allows searching within a specific pre-defined bucket
 
   - Can be a specific bucket
 
-- ``relevancy`` (default: 10) -- allows to adjust search results order
+- ``relevancy`` (default: 10) -- allows adjusting the of the results
 
   - 10 -- for the most **relevant** results to be at the top
   - 1 -- for the most **recent** results to be at the top
