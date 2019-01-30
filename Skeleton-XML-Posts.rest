@@ -24,7 +24,7 @@ Attributes
 
   - *current_page* -- converted into one of the following sources: *tag*, *search* or *frontpage*
   - *frontpage* (see: `Section Source <#section-source>`_)
-  - *tag* (see: `Section Source <#tag-source>`_)
+  - *tag* (see: `Tag Source <#tag-source>`_)
   - *search* (see: `Search Source <#search-source>`_)
 
 - ``source_site`` (default: *current_site*) -- sets up the context
