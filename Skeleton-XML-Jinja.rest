@@ -6,15 +6,26 @@ Usage
 
 .. code:: xml
 
-    <jinja
-        template="path/to/jinja/template.html"
-    />
-
-.. code:: xml
-
-    <jinja>
+    <jinja><![CDATA[
         Hello, {{context.post.roar_authors[0].title}}!
-    </jinja>
+    ]]></jinja>
 
-Attributes
-----------
+Variables
+---------
+
+.. code:: js
+
+    {
+        "context": {
+            "post": {  // is `null` for any page other than Post Page
+                ...
+            },
+            "is_amp": Boolean,
+            "is_mobile": Boolean,
+            "is_tablet": Boolean,
+            "is_desktop": Boolean,
+            "is_writer_home_page": Boolean,
+            "NoAds": Boolean,
+            "global_settings": Object,  // contains all the <variable> elements from Global Settings block
+        }
+    }
