@@ -1,0 +1,45 @@
+Skeleton XML
+============
+
+Elements
+--------
+
+.. code:: xml
+
+    <abtests>
+        <abtest name="Some name" query-param="anything" query-value="here">
+            ...
+        </abtest>
+        <abtest name="Some name" query-param="socialux" query-value="true" use-cookie="true">
+            ...
+        </abtest>
+    </abtests>
+
+.. code:: xml
+
+    <posts source="filtered" from_sections_of_current_post="true" limit="10" />
+
+.. code:: xml
+
+    <authors group="readers" order="rating" limit="10" />
+
+.. code:: xml
+
+    <authors_search type="community" limit="10" cache_ttl_in_seconds="60" /><!-- works on Search Page only -->
+
+.. code:: xml
+
+    <talk 
+        talk_id="post:{{post.id}}:comments" 
+        order="best" 
+        limit="10" 
+        cache_ttl_in_seconds="60" 
+        load_for_logged_in_users="false" 
+    />
+
+.. code:: xml
+
+    <next_page>
+        <posts source="filtered" from_sections_of_current_post="true" limit="10" />
+    </next_page>
+
