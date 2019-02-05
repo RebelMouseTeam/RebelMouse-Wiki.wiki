@@ -11,3 +11,4 @@
 - Skeleton XML
   - [Posts](Skeleton-XML-Posts)
   - [Authors](Skeleton-XML-Authors)
+  - [Jinja](Skeleton-XML-Jinja)
