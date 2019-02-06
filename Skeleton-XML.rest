@@ -6,6 +6,21 @@ Elements
 
 .. code:: xml
 
+    <blocks>
+        <block name="Some name">
+            ...
+        </block>
+        <block name="Some other name">
+            ...
+        </block>
+    </blocks>
+
+.. code:: xml
+
+    <call_block name="Some name" />
+
+.. code:: xml
+
     <abtests>
         <abtest 
             name="Some name" 
@@ -21,6 +36,26 @@ Elements
                 ...
         </abtest>
     </abtests>
+
+.. code:: xml
+
+    <if test="{{skeleton expression}}">
+        ...
+    </if>
+
+.. code:: xml
+
+    <choose>
+        <when test="{{skeleton expression}}">
+            ...
+        </when>
+        <when test="{{skeleton expression}}">
+            ...
+        </when>
+        <otherwise>
+            ...
+        </otherwise>
+    </choose>
 
 .. code:: xml
 
@@ -63,3 +98,5 @@ Elements
             limit="10" />
     </next_page>
 
+Expressions
+-----------
