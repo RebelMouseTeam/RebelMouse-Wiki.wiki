@@ -95,15 +95,6 @@ Elements
 
 .. code:: xml
 
-    <next_page>
-        <posts 
-            source="filtered" 
-            from_sections_of_current_post="true" 
-            limit="10" />
-    </next_page>
-
-.. code:: xml
-
     <canonical_url>{{skeleton expression}}</canonical_url>
     <canonical_url /><!-- On Post Page, uses the URL from the post -->
     <canonical_url safe_params="page,utm_campaign" /><!-- 
@@ -117,6 +108,54 @@ Elements
         For Section Page, uses `section.meta_tags`;
         For any other page, uses `some keywords` text from the element
     -->
+
+.. code:: xml
+
+    <meta_description>some keywords</meta_keywords><!-- 
+        For Post Page, uses `post.meta_description` or `Facebook description`;
+        For Section Page, uses `section.about_html`;
+        For any other page, uses `some keywords` text from the element
+    -->
+
+.. code:: xml
+
+    <title_skeleton>some keywords</meta_keywords><!-- 
+        For Section Page, uses `section.meta_title`;
+        For any other page, uses `some keywords` text from the element
+    -->
+
+.. code:: xml
+
+    <raw_sections />
+
+.. code:: xml
+
+    <post_sections />
+
+.. code:: xml
+
+    <chartbeat />
+
+.. code:: xml
+
+    <comsore />
+
+.. code:: xml
+
+    <next_post />
+
+.. code:: xml
+
+    <next_article />
+
+.. code:: xml
+
+    <next_page>
+        <posts 
+            source="filtered" 
+            from_sections_of_current_post="true" 
+            limit="10" />
+    </next_page>
 
 Expressions
 -----------
