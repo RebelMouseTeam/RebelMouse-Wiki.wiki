@@ -66,6 +66,10 @@ Elements
 
 .. code:: xml
 
+    <post_content />
+
+.. code:: xml
+
     <authors 
         group="readers" 
         order="rating" 
@@ -97,6 +101,22 @@ Elements
             from_sections_of_current_post="true" 
             limit="10" />
     </next_page>
+
+.. code:: xml
+
+    <canonical_url>{{skeleton expression}}</canonical_url>
+    <canonical_url /><!-- On Post Page, uses the URL from the post -->
+    <canonical_url safe_params="page,utm_campaign" /><!-- 
+        On page other than Post Page, uses current URL filtering out unsafe parameters 
+    -->
+
+.. code:: xml
+
+    <meta_keywords>some keywords</meta_keywords><!-- 
+        For Post Page, uses `post.public_tags`;
+        For Section Page, uses `section.meta_tags`;
+        For any other page, uses `some keywords` text from the element
+    -->
 
 Expressions
 -----------
