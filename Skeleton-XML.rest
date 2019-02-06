@@ -62,7 +62,41 @@ Elements
     <posts 
         source="filtered" 
         from_sections_of_current_post="true" 
-        limit="10" />
+        limit="10"
+    >
+        <filters>
+            <add_buckets 
+                from_sections="politics,health-care" 
+                as="section:{section_id}" />
+            <add_buckets><![CDATA[ ... jinja template ... ]]></add_buckets>
+            <add_text as="extra_post_field"><![CDATA[ ... jinja template ... ]]></add_text>
+            <insert_into_body 
+                template="path/to/wrapper/template.html"
+                position="below"
+                paragraph="0"
+            ><![CDATA[ ... jinja template ... ]]></insert_into_body>
+            <insert_ads_into_body />
+            <load_page_views 
+               bucket="~all~"
+               period="lifetime"
+               as="page_views"
+            />
+            <load_talk 
+                type="comments"
+                order="newest"
+                limit="10"
+                as="comments"
+            />
+            <set_image_size 
+                url="200x200,400x400"
+                mobile_url="120x200,240x400"
+            />
+            <datetime_ago
+                field_name="created_ts"
+                new_field_name="created_ago"
+            />
+        </filters>
+    </posts>
 
 .. code:: xml
 
