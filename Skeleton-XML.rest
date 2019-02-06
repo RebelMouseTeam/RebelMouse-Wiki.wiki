@@ -67,7 +67,8 @@ Elements
         <filters>
             <add_buckets 
                 from_sections="politics,health-care" 
-                as="section:{section_id}" />
+                as="section:{section_id}" 
+            />
             <add_buckets><![CDATA[ ... jinja template ... ]]></add_buckets>
             <add_text as="extra_post_field"><![CDATA[ ... jinja template ... ]]></add_text>
             <insert_into_body 
@@ -95,6 +96,43 @@ Elements
                 field_name="created_ts"
                 new_field_name="created_ago"
             />
+            <string_formatter 
+                max_limit="100"
+                field_name="description"
+                new_field_name="new_description"
+            />
+            <listicle 
+                ... 
+            />
+            <comunity_site 
+                from="roar_specific_data.community_id" 
+                as="community" 
+            />
+            <copy_attribute 
+                from="roar_specific_data.community_id" 
+                as="community_id" 
+            />
+            <section />
+            <original_user_subsite />
+            <pretty_date 
+                full_format="true"
+                enable_future="true"
+                date_format="%d %B %Y"
+                strip_year_if_current="true"
+                field_name="created_ts"
+                new_field_name="new_created_ts"
+            />
+            <read_full_article />
+            <content_split_testing_filter />
+            <teaser_split_testing_filter />
+            <page_view_maker 
+                strategy="only_once_at_beggining_of_the_text" 
+            />
+            <replace_image_with_teaser_image_for_amp />
+            <is_old_post 
+                limit_date="01-27-2018" 
+            />
+            <post_body_pager />
         </filters>
     </posts>
 
