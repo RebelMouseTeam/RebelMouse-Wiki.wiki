@@ -1,0 +1,9 @@
+Post Variables
+==============
+
+.. code:: js
+
+   {
+      roar_author_ids: Array,
+      description: String
+   }
