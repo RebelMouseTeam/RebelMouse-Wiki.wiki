@@ -4,6 +4,22 @@ Post Variables
 .. code:: js
 
    {
-      roar_author_ids: Array,
-      description: String
+       "id": Integer,
+       "headline": String,
+       "subheadline": String
+       "roar_author_ids": Array,
+       "image_id": Integer,
+       "photo_credit": String,
+       "photo_caption": String,
+       "sections": Array,
+       "primary_section": Integer,
+       "og_title": String,
+       "og_description": String,
+       "tags": Array,
+       "primary_tag": String,
+       "description": String,
+       "created_ts": Integer,  // Timestamp of publish date
+       "post_url": String,
+       "google_amp_post_url": String,
+       "roar_specific_data": Object
    }
