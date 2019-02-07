@@ -76,34 +76,6 @@ Variables
                 "use_kicker_for_ia": Boolean,
                 "take_live_instant_articles": Boolean,
             },
-
-
-            'company_name',
-        'disable_stats_emails',
-        'disable_utm_params',
-        'ga_custom_dimensions',
-        'facebook_app_id',
-        'facebook_app_secret',
-        'facebook_page_id',
-        'facebook_page_token',
-        'use_instant_articles',
-        'take_live_instant_articles',
-        'instant_article_on_by_default',
-        'quantcast_id',
-        'use_kicker_for_ia',
-        'mid_ia_articles',
-        'title_for_instant_articles',
-        'ad_placement_id_for_ia',
-        're_ad_placement_id_for_ia',
-        'use_applenews_article',
-        'applenews_api_key',
-        'applenews_api_secret',
-        'applenews_channel_id',
-        'applenews_article_by_default',
-        'instagram_client_id',
-        'instagram_client_secret',
-        'twitter_api_key',
-        'twitter_api_secret'
         }
     }
 
