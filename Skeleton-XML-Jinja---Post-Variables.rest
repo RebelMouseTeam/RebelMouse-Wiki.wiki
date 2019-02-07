@@ -7,11 +7,18 @@ Post Variables
        "id": Integer,
        "headline": String,
        "subheadline": String,
+       "roar_authors": Array,
+       "description": String,  // Article body
+       "brief": String,  // Excerpt
+       "media_brief": String,  // Excerpt without stripped media
+       "primary_tag": String,
+       "tags": Array,
+       "public_tags": Array,  // Exclude tags with leading "*" or "~"
+       "section": Object,
        "basename": String,  // URL Slug
        "page_title": String,  // SEO headline
        "meta_description": String,  // SEO description
-       "section": Object,
-       "roar_authors": Array,
+       "exclude_from_search_results": Boolean,
        "image": String,  // Lead image URL
        "image_thumb": String,  // Lead image thumbnail URL
        "image_size": String,  // Format: "<width>x<height>"
@@ -22,6 +29,7 @@ Post Variables
        "image980x": String,
        "photo_credit": String,
        "photo_caption": String,
+       "frontpage_headline": String,
        "teaser_image": String,  // Article image URL for listings
        "teaser_image35x35": String,
        "teaser_image210x": String,
@@ -30,6 +38,8 @@ Post Variables
        "teaser_image980x": String,
        "teaser_photo_credit": String,
        "teaser_photo_caption": String,
+       "google_amp": Boolean,
+       "instant_article": Boolean,
        "og_title": String,  // Social headline
        "og_description": String,  // Social description
        "custom_post_tweet_text": String,  // Custom tweet text
@@ -41,12 +51,8 @@ Post Variables
        "social_teaser_image980x": String,
        "social_teaser_photo_credit": String,
        "social_teaser_photo_caption": String,
-       "primary_tag": String,
-       "tags": Array,
-       "public_tags": Array,  // Exclude tags with leading "*" or "~"
-       "description": String,  // Article body
-       "brief": String,  // Excerpt
-       "media_brief": String,  // Excerpt without stripped media
+       "original_url": String,  // URL of ingested article if any
+       "direct_links_out": Boolean,  // Enable redirection to original URL
        "created_ts": Integer,  // Timestamp of publish date
        "created_date": String,  // Publish date in format "MM/DD/YYYY"
        "formated_created_ts": String,  // Publish date in configured short format
