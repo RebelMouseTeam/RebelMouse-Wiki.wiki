@@ -29,3 +29,5 @@ Variables
             "global_settings": Object,  // contains all the <variable> elements from Global Settings block
         }
     }
+
+Refer to `Post Variables <https://github.com/RebelMouseTeam/RebelMouse-Wiki/wiki/Skeleton-XML-Jinja---Post-Variables>`_ section for more information about the available variables at post object.
