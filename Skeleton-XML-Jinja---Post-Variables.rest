@@ -7,9 +7,11 @@ Post Variables
        "id": Integer,
        "headline": String,
        "subheadline": String,
+       "page_title": String,  // SEO headline
        "basename": String,  // Slug
        "roar_authors": Array,
        "image": String,  // Image URL
+       "image_thumb": String,  // Image thumbnail URL
        "photo_credit": String,
        "photo_caption": String,
        "section": Object,
