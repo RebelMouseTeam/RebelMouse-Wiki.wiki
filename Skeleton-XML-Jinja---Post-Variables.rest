@@ -7,9 +7,9 @@ Post Variables
        "id": Integer,
        "headline": String,
        "subheadline": String,
+       "basename": String,  // URL Slug
        "page_title": String,  // SEO headline
-       "meta_description": String,  // SEO body
-       "basename": String,  // Slug
+       "meta_description": String,  // SEO description
        "section": Object,
        "roar_authors": Array,
        "image": String,  // Lead image URL
@@ -41,9 +41,9 @@ Post Variables
        "social_teaser_image980x": String,
        "social_teaser_photo_credit": String,
        "social_teaser_photo_caption": String,
+       "primary_tag": String,
        "tags": Array,
        "public_tags": Array,  // Exclude tags with leading "*" or "~"
-       "primary_tag": String,
        "description": String,  // Article body
        "brief": String,  // Excerpt
        "media_brief": String,  // Excerpt without stripped media
