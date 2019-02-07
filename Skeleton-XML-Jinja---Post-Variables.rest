@@ -8,18 +8,45 @@ Post Variables
        "headline": String,
        "subheadline": String,
        "page_title": String,  // SEO headline
+       "meta_description": String,  // SEO body
        "basename": String,  // Slug
+       "section": Object,
        "roar_authors": Array,
-       "image": String,  // Image URL
-       "image_thumb": String,  // Image thumbnail URL
+       "image": String,  // Lead image URL
+       "image_thumb": String,  // Lead image thumbnail URL
+       "image_size": String,  // Format: "<width>x<height>"
+       "image35x35": String,
+       "image210x": String,
+       "image300x": String,
+       "image600x": String,
+       "image980x": String,
        "photo_credit": String,
        "photo_caption": String,
-       "section": Object,
-       "og_title": String,
-       "og_description": String,
+       "teaser_image": String,  // Article image URL for listings
+       "teaser_image35x35": String,
+       "teaser_image210x": String,
+       "teaser_image300x": String,
+       "teaser_image600x": String,
+       "teaser_image980x": String,
+       "teaser_photo_credit": String,
+       "teaser_photo_caption": String,
+       "og_title": String,  // Social headline
+       "og_description": String,  // Social description
+       "custom_post_tweet_text": String,  // Custom tweet text
+       "social_teaser_image": String,  // Article image URL for social shares
+       "social_teaser_image35x35": String,
+       "social_teaser_image210x": String,
+       "social_teaser_image300x": String,
+       "social_teaser_image600x": String,
+       "social_teaser_image980x": String,
+       "social_teaser_photo_credit": String,
+       "social_teaser_photo_caption": String,
        "tags": Array,
+       "public_tags": Array,  // Exclude tags with leading "*" or "~"
        "primary_tag": String,
-       "description": String,
+       "description": String,  // Article body
+       "brief": String,  // Excerpt
+       "media_brief": String,  // Excerpt without stripped media
        "created_ts": Integer,  // Timestamp of publish date
        "created_date": String,  // Publish date in format "MM/DD/YYYY"
        "formated_created_ts": String,  // Publish date in configured short format
@@ -28,6 +55,10 @@ Post Variables
        "google_amp_post_url": String,
        "roar_specific_data": Object
    }
+
+.. note::
+
+   ``image``, ``teaser_image``, and ``social_teaser_image`` might have more related fields depending on ratios/sizes configuration.
 
 Author Variables
 ----------------
