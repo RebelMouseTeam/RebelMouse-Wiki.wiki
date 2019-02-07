@@ -28,3 +28,30 @@ Post Variables
        "google_amp_post_url": String,
        "roar_specific_data": Object
    }
+
+Author Variables
+----------------
+
+.. code:: js
+
+   {
+       "id": Integer,
+       "name": String,  // Slug
+       "title": String,
+       "about_html": String,  // Bio
+       "avatar": String  // Avatar URL
+   }
+
+Section Variables
+-----------------
+
+.. code:: js
+
+   {
+       "id": Integer,
+       "name": String,  // Slug
+       "title": String,
+       "tags": Array,
+       "meta_tags": Array,
+       "meta_title": String
+   }
