@@ -31,7 +31,7 @@ Post Variables
 
 Author Variables
 ----------------
-``roar_author_ids`` field is an array of objects which have the following schema:
+``roar_authors`` field is an array of objects which have the following schema:
 
 .. code:: js
 
