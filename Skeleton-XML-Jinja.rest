@@ -26,7 +26,30 @@ Variables
             "is_desktop": Boolean,
             "is_writer_home_page": Boolean,
             "NoAds": Boolean,
-            "global_settings": Object,  // contains all the <variable> elements from Global Settings block
+            "global_settings": { // contains all the <variable> elements from Global Settings block
+                "typekit-id": String,
+                "google-fonts": String,
+                "text-color": String,
+                "primary-color": String,
+                "primary-color-hover": String,
+                "secondary-color": String,
+                "font-size": int,
+                "line-height" int,
+                "primary-font": String,
+                "secondary-font": String,
+                "background-color": String,
+                "favicon": String,  // absolute url
+                "twitter-site": Striing,
+                "twitter-site-id": String,
+                "facebook-page-id": String,
+                "googleplus_default_href": String,  // url like https://plus.google.com/+weekendaswomen,
+                "pinterest_default_href": String,  // url like https://www.pinterest.com/weekendaswomen/,
+                "instagram_default_href": String,  // url like https://www.instagram.com/weekendaswomen/,
+                "facebook_default_href": String,  // url like https://www.facebook.com/weekendaswomen,
+                "linkedin_default_href": String,  // url like https://www.linked.com/in/weekendaswomen,
+                "twitter_default_href": String,  // url like https://twitter.com/weekendaswomen,
+                "youtube_default_href": String,  // url like https://www.youtube.com/user/weekendaswomen,
+            },  
         }
     }
 
