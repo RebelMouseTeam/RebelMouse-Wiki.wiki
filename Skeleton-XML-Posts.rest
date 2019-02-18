@@ -138,6 +138,7 @@ Example
         source="search"
         phrase="{{getparams.q}}"
         bucket="archieved"
+        [sections_filter]
         relevancy="5"
         limit="20"
         cache_ttl_in_seconds="120"
@@ -154,6 +155,8 @@ Attributes
 - ``bucket`` (default: ``none``) -- allows searching within a specific pre-defined bucket
 
   - Can be a specific bucket
+
+- ``[sections filter]`` (see: `Sections Filter <#sections-filter>`_)
 
 - ``relevancy`` (default: 10) -- allows adjusting the of the results
 
