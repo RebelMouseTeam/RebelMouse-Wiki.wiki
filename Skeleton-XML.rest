@@ -71,7 +71,8 @@ Elements
             />
             <add_buckets><![CDATA[ ... jinja template ... ]]></add_buckets>
             <add_text 
-                as="extra_post_field"><![CDATA[ ... jinja template ... ]]></add_text>
+                as="extra_post_field"
+            ><![CDATA[ ... jinja template ... ]]></add_text>
             <insert_into_body 
                 template="path/to/wrapper/template.html"
                 position="below"
@@ -130,7 +131,8 @@ Elements
                 strategy="only_once_at_beggining_of_the_text" 
             />
             <replace_image_with_teaser_image 
-                only-for-amp="false" />
+                only-for-amp="false" 
+            />
             <is_old_post 
                 limit_date="01-27-2018" 
             />
