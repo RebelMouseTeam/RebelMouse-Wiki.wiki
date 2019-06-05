@@ -1,6 +1,11 @@
 Skeleton XML
 ============
 
+Logging
+-------
+
+By adding `?skeleton_logging=urdirtywishes` to any page URL it is possible to investigate the flow of Skeleton execution.
+
 Elements
 --------
 
