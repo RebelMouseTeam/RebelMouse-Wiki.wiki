@@ -39,6 +39,8 @@ Attributes
 - ``source_id`` (default: ``none``) -- allows combining several ``<posts />`` elements into a single DB call
 
   - Usually generated automatically based on the other attributes
+  - But it only works for simple cases, whilst there's no guarantee that it generates unique values for different sources as desired
+  - Anyway, it is always better to explicitly define it
 
 - ``source_site`` (default: *current_site*) -- sets up the context
 
