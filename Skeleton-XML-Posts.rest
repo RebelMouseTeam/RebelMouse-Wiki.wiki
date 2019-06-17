@@ -544,8 +544,8 @@ Attributes
 
 - ``published_after`` -- allows include only posts published after the specified date
 
-  - Can be "<Year>", "<Year>-<Month>", "<Year>-<Month>-<Day>", or "<Year>-<Month>-<Day> <Hours>-<Minutes>-<Seconds>"
+  - Can be *<Year>*, *<Year>-<Month>*, *<Year>-<Month>-<Day>*, or *<Year>-<Month>-<Day> <Hours>-<Minutes>-<Seconds>*
 
 - ``published_before`` -- allows include only posts published before the specified date
 
-  - Can be "<Year>", "<Year>-<Month>", "<Year>-<Month>-<Day>", or "<Year>-<Month>-<Day> <Hours>-<Minutes>-<Seconds>"
+  - Can be *<Year>*, *<Year>-<Month>*, *<Year>-<Month>-<Day>*, or *<Year>-<Month>-<Day> <Hours>-<Minutes>-<Seconds>*
