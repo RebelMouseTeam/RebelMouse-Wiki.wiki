@@ -516,6 +516,15 @@ Examples
         ...
     />
 
+.. code:: xml
+
+    <posts 
+        ...
+        published_after="2019-01"
+        published_before="2019-01-31 23:59:59"
+        ...
+    />
+
 Attributes
 ##########
 
@@ -532,3 +541,11 @@ Attributes
 - ``published_before_current_post`` -- allows excluding posts published after the current one
 
   - Can be *true* or *false*
+
+- ``published_after`` -- allows include only posts published after the specified date
+
+  - Can be "<Year>", "<Year>-<Month>", "<Year>-<Month>-<Day>", or "<Year>-<Month>-<Day> <Hours>-<Minutes>-<Seconds>"
+
+- ``published_before`` -- allows include only posts published before the specified date
+
+  - Can be "<Year>", "<Year>-<Month>", "<Year>-<Month>-<Day>", or "<Year>-<Month>-<Day> <Hours>-<Minutes>-<Seconds>"
