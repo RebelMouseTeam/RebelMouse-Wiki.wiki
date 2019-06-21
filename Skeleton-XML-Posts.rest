@@ -160,7 +160,13 @@ Attributes
 
 - ``[sections filter]`` (see: `Sections Filter <#sections-filter>`_)
 
-- ``relevancy`` (default: 10) -- allows adjusting the of the results
+- ``decay_speed`` (default: 10) -- allows adjusting the order of the results
+
+  - 10 -- for the most **recent** results to be at the top
+  - 1 -- for the most **relevant** results to be at the top
+
+
+- ``relevancy`` (default: 1) -- allows adjusting the order of the results
 
   - 10 -- for the most **relevant** results to be at the top
   - 1 -- for the most **recent** results to be at the top
