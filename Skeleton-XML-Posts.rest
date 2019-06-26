@@ -140,6 +140,7 @@ Example
         source="search"
         phrase="{{getparams.q}}"
         bucket="archieved"
+        [types filter]
         [sections_filter]
         relevancy="5"
         limit="20"
@@ -157,6 +158,7 @@ Attributes
 - ``bucket`` (default: ``none``) -- allows searching within a specific pre-defined bucket
 
   - Can be a specific bucket
+- ``[types filter]`` (see: `Types Filter <#types-filter>`_)
 
 - ``[sections filter]`` (see: `Sections Filter <#sections-filter>`_)
 
@@ -212,6 +214,7 @@ Example
 
     <posts 
         source="filtered"
+        [types filter]
         [statuses filter]
         [sections filter]
         [authors filter]
@@ -223,6 +226,7 @@ Example
 Attributes
 ##########
 
+- ``[types filter]`` (see: `Types Filter <#types-filter>`_)
 - ``[statuses filter]`` (see: `Statuses Filter <#statuses-filter>`_)
 - ``[sections filter]`` (see: `Sections Filter <#sections-filter>`_)
 - ``[authors filter]`` (see: `Authors Filter <#authors-filter>`_)
@@ -301,6 +305,45 @@ Notes
 
 Filters
 -------
+
+Types Filter
+************
+
+Example
+#######
+
+.. code:: xml
+
+    <posts
+        ...
+        from_types="article"
+        from_types_other_than="special"
+        ...
+    />
+
+Attributes
+##########
+- ``from_types`` -- allows including posts by specific types
+
+  - Can be a comma separated list of types
+  - Can be a Skeleton Expression
+
+- ``from_types_other_than`` -- allows excluding posts by specific types
+
+  - Can be a comma separated list of types
+  - Can be a Skeleton Expression
+
+Types
+########
+- *article* -- **TBD**
+- *image* -- **TBD**
+- *video* -- **TBD**
+- *event* -- **TBD**
+- *place* -- **TBD**
+- *recipe* -- **TBD**
+- *product* -- **TBD**
+- *special* -- alias for *event,place,recipe,product* (subject to change)
+
 
 Statuses Filter
 ***************
